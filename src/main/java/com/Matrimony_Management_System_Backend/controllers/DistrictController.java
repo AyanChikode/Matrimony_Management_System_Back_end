@@ -86,7 +86,7 @@ public class DistrictController {
 		return new ResponseEntity<>(HttpStatus.OK);
 	}
 	
-	@PutMapping("/update{id}")
+	@PutMapping("/update/{id}")
 	public ResponseEntity<District> updateDistrictById(@PathVariable ("id") int id,@Valid @RequestBody DistrictDto districtDto){
 		
 		District district = districtService.getDistrictById(id);

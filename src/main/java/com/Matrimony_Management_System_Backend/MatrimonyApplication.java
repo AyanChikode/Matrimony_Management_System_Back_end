@@ -9,7 +9,6 @@ public class MatrimonyApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(MatrimonyApplication.class, args);
 		System.out.println("Matrimony Project is running .....");
-//		7778885892
 		
 		
 	}

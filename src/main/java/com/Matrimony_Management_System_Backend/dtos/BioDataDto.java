@@ -5,7 +5,8 @@ import lombok.Data;
 
 @Data
 public class BioDataDto {
-	
-	@NotNull(message = "Customer Id is Required for Biodata ")
-	private int customer_id;
+
+    @NotNull(message = "Profile Id is Required")
+    private Integer profileId;
+
 }

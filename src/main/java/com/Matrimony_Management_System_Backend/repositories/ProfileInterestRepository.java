@@ -3,6 +3,7 @@ package com.Matrimony_Management_System_Backend.repositories;
 import java.util.List;
 
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
 
 import com.Matrimony_Management_System_Backend.entities.ProfileInterest;
 
@@ -32,4 +33,20 @@ public interface ProfileInterestRepository extends JpaRepository<ProfileInterest
             Integer customerId
     );
 
+    long countByStatus(String status);
+
+    @Query("""
+            SELECT p
+            FROM ProfileInterest p
+            WHERE
+            (
+                p.fromCustomer.id = :customerId
+                OR
+                p.toCustomer.id = :customerId
+            )
+            AND p.status = 'ACCEPTED'
+            """)
+    List<ProfileInterest> findMutualMatches(Integer customerId);
+    
+    
 }

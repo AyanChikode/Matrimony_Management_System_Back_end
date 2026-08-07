@@ -77,7 +77,7 @@ public class TalukaController {
 		return new ResponseEntity<>(taluka, HttpStatus.OK); 
 	}
 	
-	@DeleteMapping("/dalete/{id}")
+	@DeleteMapping("/delete/{id}")
 	public ResponseEntity<Void> deleteTalukaById(@PathVariable ("id") int id){
 		
 		Taluka taluka = talukaService.getTalukaById(id);

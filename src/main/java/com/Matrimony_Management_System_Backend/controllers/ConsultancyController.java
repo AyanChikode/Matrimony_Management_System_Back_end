@@ -26,7 +26,7 @@ import com.Matrimony_Management_System_Backend.service.ConsultancyService;
 import jakarta.validation.Valid;
 
 @RestController
-@RequestMapping("/Consultancies")
+@RequestMapping("/consultancies")
 @CrossOrigin
 public class ConsultancyController {
 

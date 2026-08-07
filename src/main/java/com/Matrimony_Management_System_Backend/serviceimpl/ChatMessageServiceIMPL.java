@@ -28,12 +28,7 @@ public class ChatMessageServiceIMPL implements ChatMessageService {
 	            Integer senderId,
 	            Integer receiverId) {
 
-	        return repository
-	                .findBySender_IdAndReceiver_IdOrSender_IdAndReceiver_IdOrderBySentAtAsc(
-	                        senderId,
-	                        receiverId,
-	                        receiverId,
-	                        senderId);
+	        return repository.getConversation(senderId, receiverId);
 
 	    }
 

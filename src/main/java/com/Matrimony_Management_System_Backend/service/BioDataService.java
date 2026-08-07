@@ -4,6 +4,6 @@ import com.Matrimony_Management_System_Backend.dtos.BioDataDto;
 
 public interface BioDataService {
 
-	public byte[] generateBiodata(BioDataDto bioDataDto);
+    byte[] generateBiodata(BioDataDto dto);
 
 }

@@ -14,7 +14,7 @@ import lombok.ToString;
 @Entity
 @Table(name="religions")
 @Data
-@AllArgsConstructor
+@AllArgsConstructor     
 @NoArgsConstructor
 @ToString
 public class Religion {
